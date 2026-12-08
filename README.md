@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/vGxmboa"><img src="https://img.shields.io/badge/GitHub-vGxmboa-171717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/LucaGamboa1337"><img src="https://img.shields.io/badge/GitHub-LucaGamboa1337-171717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://discord.gg/808city"><img src="https://img.shields.io/badge/Discord-808%20City-FF2D4D?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
-  <img src="https://komarev.com/ghpvc/?username=vGxmboa&color=ff2d4d&style=flat-square&label=Profile+views" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=LucaGamboa1337&color=ff2d4d&style=flat-square&label=Profile+views" alt="Profile views" />
 </p>
 
 ---
@@ -53,18 +53,16 @@ I'm a backend developer from Germany with a passion for building custom systems,
   </tr>
 </table>
 
+### GitHub activity
 
-## GitHub activity
+<p align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=LucaGamboa1337&amp;show_icons=true&amp;bg_color=101014&amp;title_color=FF2D4D&amp;icon_color=FF2D4D&amp;text_color=E8E8E8&amp;border_color=29292F" alt="GitHub stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=LucaGamboa1337&amp;layout=compact&amp;bg_color=101014&amp;title_color=FF2D4D&amp;text_color=E8E8E8&amp;border_color=29292F" alt="Most used languages" />
+</p>
 
-<div align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=vGxmboa&show_icons=true&bg_color=0d1117&title_color=FF2D4D&icon_color=FF2D4D&text_color=ffffff&hide_border=true" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=vGxmboa&layout=compact&bg_color=0d1117&title_color=FF2D4D&text_color=ffffff&hide_border=true" />
-</div>
-
-<div align="center">
-  <img width="95%" src="https://streak-stats.demolab.com?user=vGxmboa&theme=dark&hide_border=true&background=0D1117&ring=FF2D4D&fire=FF2D4D&currStreakLabel=FF2D4D" />
-</div>
-
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=LucaGamboa1337&amp;theme=dark&amp;hide_border=true&amp;background=101014&amp;ring=FF2D4D&amp;fire=FF2D4D&amp;currStreakLabel=FF2D4D" alt="GitHub contribution streak" />
+</p>
 
 ---
 
