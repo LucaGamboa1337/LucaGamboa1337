@@ -1,69 +1,66 @@
-<h1 align="center">Hey, I'm Luca 👋</h1>
+<img src="./assets/header.jpg" width="100%" alt="Luca. Multiplayer, game servers and infrastructure." />
 
-<p align="center">
-  <b>Backend Developer · FiveM Developer · Project Lead</b><br />
-  Based in Germany 🇩🇪
-</p>
+I'm Luca, a developer from Germany. I lead and develop **OBSCURA RP**, a multiplayer roleplay project built on Hogwarts Legacy, and I run **808 City**, a FiveM roleplay project. My work covers gameplay systems, backend, UI/UX and the servers it all runs on.
 
-<p align="center">
-  <a href="https://github.com/LucaGamboa1337"><img src="https://img.shields.io/badge/GitHub-LucaGamboa1337-171717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://discord.gg/808city"><img src="https://img.shields.io/badge/Discord-808%20City-FF2D4D?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
-  <img src="https://komarev.com/ghpvc/?username=LucaGamboa1337&color=ff2d4d&style=flat-square&label=Profile+views" alt="Profile views" />
-</p>
+## OBSCURA RP
 
----
-
-### About me
-
-I'm a backend developer from Germany with a passion for building custom systems, developing multiplayer experiences and managing game server infrastructure.
-
-- Currently working on **808 City V2**
-- Focused on backend development, performance and maintainable code
-- Interested in game development, databases and Linux server administration
-
-### Tech stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=lua,js,php,html,css,mysql,linux,debian,git,github,vscode&perline=11" alt="Lua, JavaScript, PHP, HTML, CSS, MySQL, Linux, Debian, Git, GitHub and VS Code" />
-</p>
+<a href="https://www.obscura-roleplay.com/"><img src="./assets/obscura-rp.jpg" width="100%" alt="OBSCURA RP. Hogwarts Legacy roleplay, set in 1883. ArcaneMP, multiplayer and game systems." /></a>
 
 <p>
-  <img src="https://img.shields.io/badge/FiveM-171717?style=flat-square&logo=fivem&logoColor=FF2D4D" alt="FiveM" />
-  <img src="https://img.shields.io/badge/ESX%20Legacy-171717?style=flat-square" alt="ESX Legacy" />
-  <img src="https://img.shields.io/badge/oxmysql-171717?style=flat-square" alt="oxmysql" />
-  <img src="https://img.shields.io/badge/Apache-171717?style=flat-square&logo=apache&logoColor=FF2D4D" alt="Apache" />
+  <img src="https://img.shields.io/badge/Status-Test_phase-6D3FD1?style=flat-square&labelColor=1A1030" alt="Status: test phase" />
+  <img src="https://img.shields.io/badge/Launch-17_Dec_2026-C9974A?style=flat-square&labelColor=1A1030" alt="Launch: 17 December 2026" />
 </p>
 
----
+A German-language roleplay server on ArcaneMP, set in 1883 in its own timeline. Players create their own characters instead of playing figures from the books. I'm project lead and developer.
 
-### Featured project
+| Status | Systems |
+| :-- | :-- |
+| **Done** | Character creation and house sorting, spellbook with free slot assignment, spell skill tree, player duels, shops and custom wands, HUD, map and minimap, carriages, owl post, wanted system, tutorial |
+| **In development** | Expanding the spell system (50+ spells), character progression, school system, house points, inventory and economy, combat, Discord authentication, admin tools, persistent world sync, custom maps and level design, animations and visual effects, server performance and scaling |
+| **Planned** | Professions such as potions, herbology and magical beasts, more brooms and mounts |
 
-<table>
-  <tr>
-    <td width="32%" align="center" valign="middle">
-      <a href="https://www.808city.eu/"><img src="./assets/808-city.webp" width="230" alt="808 City logo" /></a>
-    </td>
-    <td valign="middle">
-      <h3>808 City</h3>
-      <b>Project Lead &amp; Backend Developer</b>
-      <p>A German FiveM roleplay project focused on custom systems, performance and a community-driven roleplay experience.</p>
-      <a href="https://www.808city.eu/"><img src="https://img.shields.io/badge/Website-FF2D4D?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" /></a>
-      <a href="https://discord.gg/808city"><img src="https://img.shields.io/badge/Discord-171717?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
-    </td>
-  </tr>
-</table>
+### Obscura Launcher
 
-### GitHub activity
+The Windows launcher for the server, written in C#. It installs the ArcaneMP client, shows the server status, connects players and updates itself. The current version is 1.4.4, and the source is public so anyone can check what it does.
 
-<p align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=LucaGamboa1337&amp;show_icons=true&amp;bg_color=101014&amp;title_color=FF2D4D&amp;icon_color=FF2D4D&amp;text_color=E8E8E8&amp;border_color=29292F" alt="GitHub stats" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs?username=LucaGamboa1337&amp;layout=compact&amp;bg_color=101014&amp;title_color=FF2D4D&amp;text_color=E8E8E8&amp;border_color=29292F" alt="Most used languages" />
+[Website](https://www.obscura-roleplay.com/) · [Discord](https://discord.gg/obscurarp) · [Launcher source](https://github.com/LucaGamboa1337/Obscura-Launcher)
+
+## 808 City
+
+<a href="https://www.808city.eu/"><img src="./assets/808-city-banner.jpg" width="100%" alt="808 City. FiveM roleplay systems and infrastructure." /></a>
+
+<p>
+  <img src="https://img.shields.io/badge/Status-V2_in_development-FF2D4D?style=flat-square&labelColor=171717" alt="Status: V2 in development" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=LucaGamboa1337&amp;theme=dark&amp;hide_border=true&amp;background=101014&amp;ring=FF2D4D&amp;fire=FF2D4D&amp;currStreakLabel=FF2D4D" alt="GitHub contribution streak" />
-</p>
+A German GTA roleplay project on FiveM, based on ESX Legacy and custom resources. I'm project lead and developer.
 
----
+| Area | What I work on |
+| :-- | :-- |
+| **Gameplay** | Custom inventory, vehicle management, gang wars and FFA, daily rewards and progression |
+| **Economy** | Economy systems and banking |
+| **Interface** | HUD, smartphone, character and clothing systems, UI/UX design |
+| **Infrastructure** | Database optimization, server and resource management, anticheat and voice chat integration |
 
-<p align="center"><sub>Building, improving and learning — one commit at a time.</sub></p>
+Built with Lua, JavaScript, HTML, CSS, ESX Legacy, ox_lib, ox_target, oxmysql, MariaDB, pma-voice and txAdmin.
+
+[Website](https://www.808city.eu/) · [Discord](https://discord.gg/808city)
+
+## Tech
+
+<img src="https://skillicons.dev/icons?i=js,ts,lua,py,cs,html,css,mysql,unreal,linux,debian,git,github,vscode&perline=7" alt="JavaScript, TypeScript, Lua, Python, C#, HTML, CSS, MySQL, Unreal Engine, Linux, Debian, Git, GitHub and VS Code" />
+
+- **Multiplayer:** ArcaneMP, FiveM with ESX and QBCore, Nanos World
+- **Engine and content:** Unreal Engine 4 and 5, Hogwarts Legacy Creator Kit, game and level design
+- **Data and servers:** SQL, MariaDB, MySQL, database architecture, Debian administration, performance tuning
+- **Workflow:** Claude Code, OpenAI Codex, MCP integrations, Graphify, development automation
+
+## GitHub activity
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LucaGamboa1337&theme=tokyonight" width="100%" alt="Contribution graph and account statistics for LucaGamboa1337" />
+
+<img src="https://github-stats-extended.vercel.app/api/top-langs?username=LucaGamboa1337&layout=compact&bg_color=1A1B27&title_color=70A5FD&text_color=C9C3E6&hide_border=true" alt="Most used languages in public repositories" />
+
+The launcher is the only project code I have published here so far.
+
+<sub>OBSCURA RP is an unofficial fan project and is not affiliated with Warner Bros. Games, Avalanche Software or Portkey Games. Hogwarts Legacy and related names are trademarks of their respective owners.</sub>
